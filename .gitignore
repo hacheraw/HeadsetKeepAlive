@@ -1,0 +1,27 @@
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Virtual environments
+env_build/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
